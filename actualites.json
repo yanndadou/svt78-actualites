@@ -1,6 +1,33 @@
 {
-  "actualisation": "2026-12-06T15:49:56.768523+00:00",
+  "actualisation": "2026-12-07T19:56:46.380054+00:00",
   "articles": [
+    {
+      "source": "CNRS Le Journal",
+      "theme": "Vivant",
+      "titre": "Paludisme : stresser le parasite pour le vaincre",
+      "lien": "https://lejournal.cnrs.fr/articles/paludisme-stresser-le-parasite-pour-le-vaincre",
+      "date": "2026-12-07T14:49:06+00:00",
+      "resume": "Une équipe de chimistes et de biologistes veut exploiter le stress oxydant pour détruire le parasite responsable du paludisme.",
+      "image": "https://lejournal.cnrs.fr/sites/default/files/styles/social/public/assets/images/ird_073675_ori_vp_0.jpg?itok=zpOSPcv9"
+    },
+    {
+      "source": "CNRS Terre et Univers",
+      "theme": "Géosciences",
+      "titre": "Une horloge atomique durable dans les sédiments lacustres d'Amérique du Sud",
+      "lien": "https://www.insu.cnrs.fr/fr/une-horloge-atomique-durable-dans-les-sediments-lacustres-damerique-du-sud",
+      "date": "2026-12-07T11:57:17+00:00",
+      "resume": "",
+      "image": ""
+    },
+    {
+      "source": "Inserm",
+      "theme": "Santé",
+      "titre": "Faites votre coloscopie !",
+      "lien": "https://www.inserm.fr/actualite/faites-votre-coloscopie/",
+      "date": "2026-12-07T07:00:00+00:00",
+      "resume": "Le long-métrage documentaire André is an idiot raconte l’histoire vraie d’André Ricciardi, publicitaire californien désopilant, qui s’est défilé devant la coloscopie.…",
+      "image": ""
+    },
     {
       "source": "CNRS Le Journal",
       "theme": "Vivant",
@@ -90,15 +117,6 @@
       "date": "2026-12-01T10:42:54+00:00",
       "resume": "",
       "image": ""
-    },
-    {
-      "source": "CNRS Le Journal",
-      "theme": "Vivant",
-      "titre": "Paludisme : stresser le parasite pour le vaincre",
-      "lien": "https://lejournal.cnrs.fr/articles/paludisme-stresser-le-parasite-pour-le-vaincre",
-      "date": "2026-11-30T14:18:30+00:00",
-      "resume": "Une équipe de chimistes et de biologistes veut exploiter le stress oxydant pour détruire le parasite responsable du paludisme.",
-      "image": "https://lejournal.cnrs.fr/sites/default/files/styles/social/public/assets/images/ird_073675_ori_vp_0.jpg?itok=zpOSPcv9"
     },
     {
       "source": "CNRS Le Journal",
@@ -218,15 +236,6 @@
       "image": ""
     },
     {
-      "source": "Inserm",
-      "theme": "Santé",
-      "titre": "Mélissa Macalli : mieux prévenir le suicide chez les jeunes",
-      "lien": "https://www.inserm.fr/actualite/melissa-macalli-mieux-prevenir-le-suicide-chez-les-jeunes/",
-      "date": "2026-11-19T07:00:00+00:00",
-      "resume": "Portée par le besoin de comprendre les ressorts de la détresse psychique des jeunes adultes pour mieux les aider, Mélissa Macalli s’appuie sur un parcours professionnel riche…",
-      "image": ""
-    },
-    {
       "source": "CNRS Terre et Univers",
       "theme": "Géosciences",
       "titre": "Prix 2026 de l’Académie des sciences : des chercheuses et chercheurs CNRS Terre & Univers à l’honneur",
@@ -261,15 +270,6 @@
       "date": "2026-11-13T23:44:55+00:00",
       "resume": "Les canicules frappent aussi mers et océans. À l’été 2026, avec la succession de vagues de chaleur, les températures des eaux ont battu des records dans le monde. La…",
       "image": "https://lejournal.cnrs.fr/sites/default/files/styles/social/public/assets/images/cnrs_20110001_1424_vp_ok.jpg?itok=nC3Htwz3"
-    },
-    {
-      "source": "CNRS Terre et Univers",
-      "theme": "Géosciences",
-      "titre": "2 projets INSU obtiennent une bourse ERC Synergy 2026 !",
-      "lien": "https://www.insu.cnrs.fr/fr/cnrsinfo/2-projets-insu-obtiennent-une-bourse-erc-synergy-2026",
-      "date": "2026-11-12T14:06:43+00:00",
-      "resume": "",
-      "image": ""
     }
   ]
 }
