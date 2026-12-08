@@ -1,6 +1,24 @@
 {
-  "actualisation": "2026-12-07T19:56:46.380054+00:00",
+  "actualisation": "2026-12-08T18:50:11.720410+00:00",
   "articles": [
+    {
+      "source": "CNRS Terre et Univers",
+      "theme": "Géosciences",
+      "titre": "Confirmation d’une tempête solaire extrême survenue il y a 14 300 ans",
+      "lien": "https://www.insu.cnrs.fr/fr/cnrsinfo/confirmation-dune-tempete-solaire-extreme-survenue-il-y-14-300-ans",
+      "date": "2026-12-08T15:30:27+00:00",
+      "resume": "Confirmation d’une tempête solaire extrême survenue il y a 14 300 ans mrobe mar 08/12/2026 - 16:30 - A + A De nouvelles mesures de 10 Be dans une carotte de glace d’Antarctique…",
+      "image": ""
+    },
+    {
+      "source": "CNRS Terre et Univers",
+      "theme": "Géosciences",
+      "titre": "ILICO, cœur de l'observation littorale et côtière, fête ses dix ans",
+      "lien": "https://www.insu.cnrs.fr/fr/cnrsinfo/ilico-coeur-de-lobservation-littorale-et-cotiere-fete-ses-dix-ans",
+      "date": "2026-12-08T13:49:12+00:00",
+      "resume": "",
+      "image": ""
+    },
     {
       "source": "CNRS Le Journal",
       "theme": "Vivant",
@@ -103,7 +121,7 @@
     {
       "source": "CNRS Terre et Univers",
       "theme": "Géosciences",
-      "titre": "Vulgarisation des enjeux climatiques : Quand le CNRS et France Télévisions travaillent main dans la main",
+      "titre": "Vulgarisation des enjeux climatiques : quand le CNRS et France Télévisions travaillent main dans la main",
       "lien": "https://www.insu.cnrs.fr/fr/medaille-journal-meteo-climat",
       "date": "2026-12-01T13:07:07+00:00",
       "resume": "",
@@ -115,7 +133,7 @@
       "titre": "La Terre a-t-elle autrefois brutalement basculé en glaciation malgré un CO₂ élevé ?",
       "lien": "https://www.insu.cnrs.fr/fr/cnrsinfo/la-terre-t-elle-autrefois-brutalement-bascule-en-glaciation-malgre-un-co2-eleve",
       "date": "2026-12-01T10:42:54+00:00",
-      "resume": "",
+      "resume": "La Terre a-t-elle autrefois brutalement basculé en glaciation malgré un CO₂ élevé ? mrobe mar 01/12/2026 - 11:42 - A + A À la fin de l’Ordovicien, une glaciation majeure sous…",
       "image": ""
     },
     {
@@ -142,7 +160,7 @@
       "titre": "Des astronomes découvrent un étrange système de trois étoiles à seulement 28 années-lumière de la Terre",
       "lien": "https://www.insu.cnrs.fr/fr/cnrsinfo/des-astronomes-decouvrent-un-etrange-systeme-de-trois-etoiles-seulement-28-annees-lumiere",
       "date": "2026-11-27T15:09:59+00:00",
-      "resume": "",
+      "resume": "Des astronomes découvrent un étrange système de trois étoiles à seulement 28 années-lumière de la Terre mrobe ven 27/11/2026 - 16:09 - A + A Une équipe internationale a…",
       "image": ""
     },
     {
@@ -232,7 +250,7 @@
       "titre": "Fertiliser l’océan en fer : l’impasse des essais à grande échelle",
       "lien": "https://www.insu.cnrs.fr/fr/cnrsinfo/fertiliser-locean-en-fer-limpasse-des-essais-grande-echelle",
       "date": "2026-11-19T10:42:01+00:00",
-      "resume": "",
+      "resume": "Fertiliser l’océan en fer : l’impasse des essais à grande échelle mrobe jeu 19/11/2026 - 11:42 - A + A Une équipe internationale menée par des chercheurs CNRS-INSU soutient que…",
       "image": ""
     },
     {
@@ -250,26 +268,8 @@
       "titre": "Les glaces du bassin antarctique de Wilkes, une menace sérieuse pour l’élévation du niveau de la mer",
       "lien": "https://www.insu.cnrs.fr/fr/cnrsinfo/les-glaces-du-bassin-antarctique-de-wilkes-une-menace-serieuse-pour-lelevation-du-niveau",
       "date": "2026-11-17T13:07:35+00:00",
-      "resume": "",
+      "resume": "Les glaces du bassin antarctique de Wilkes, une menace sérieuse pour l’élévation du niveau de la mer mrobe mar 17/11/2026 - 14:07 - A + A En Antarctique de l’Est, le bassin…",
       "image": ""
-    },
-    {
-      "source": "CNRS Le Journal",
-      "theme": "Vivant",
-      "titre": "Rockeur et chercheur !",
-      "lien": "https://lejournal.cnrs.fr/articles/rockeur-et-chercheur",
-      "date": "2026-11-16T08:31:52+00:00",
-      "resume": "Sébastien Wolf, guitariste du groupe Feu! Chatterton, est aussi biologiste au CNRS, à la pointe de la recherche pour dévoiler les derniers secrets du cerveau.",
-      "image": "https://lejournal.cnrs.fr/sites/default/files/styles/social/public/assets/images/frc_4899_72dpi.jpg?itok=gHMKhEkS"
-    },
-    {
-      "source": "CNRS Le Journal",
-      "theme": "Vivant",
-      "titre": "La biodiversité face aux canicules marines",
-      "lien": "https://lejournal.cnrs.fr/videos/la-biodiversite-face-aux-canicules-marines",
-      "date": "2026-11-13T23:44:55+00:00",
-      "resume": "Les canicules frappent aussi mers et océans. À l’été 2026, avec la succession de vagues de chaleur, les températures des eaux ont battu des records dans le monde. La…",
-      "image": "https://lejournal.cnrs.fr/sites/default/files/styles/social/public/assets/images/cnrs_20110001_1424_vp_ok.jpg?itok=nC3Htwz3"
     }
   ]
 }
