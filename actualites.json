@@ -1,6 +1,15 @@
 {
-  "actualisation": "2026-12-10T23:10:50.898234+00:00",
+  "actualisation": "2026-12-11T23:45:54.371772+00:00",
   "articles": [
+    {
+      "source": "CNRS Le Journal",
+      "theme": "Vivant",
+      "titre": "Manchot pygmée : pêcher ou mourir",
+      "lien": "https://lejournal.cnrs.fr/videos/manchot-pygmee-pecher-ou-mourir",
+      "date": "2026-12-11T10:40:46+00:00",
+      "resume": "Pourquoi les manchots pygmées rentrent-ils parfois le ventre quasi vide quand les poissons abondent au large ? Au sud de l’Australie, des scientifiques ont suivi les plongées…",
+      "image": "https://lejournal.cnrs.fr/sites/default/files/styles/social/public/assets/images/istock-155285793_vp.jpg?itok=ePFwl1YM"
+    },
     {
       "source": "Inserm",
       "theme": "Santé",
@@ -260,15 +269,6 @@
       "lien": "https://www.inserm.fr/actualite/portrait/francois-pattou-developper-une-intuition-clinique-jusquau-progres-therapeutique/",
       "date": "2026-11-24T08:01:00+00:00",
       "resume": "Chercheur et clinicien, François Pattou n’a fait qu’innover en chirurgie métabolique. Après avoir développé la greffe de cellules pancréatiques contre le diabète de type 1, il…",
-      "image": ""
-    },
-    {
-      "source": "Inserm",
-      "theme": "Santé",
-      "titre": "Pierre Paoletti : Faire la lumière sur la communication neuronale",
-      "lien": "https://www.inserm.fr/actualite/portrait/pierre-paoletti-faire-la-lumiere-sur-la-communication-neuronale/",
-      "date": "2026-11-24T07:43:00+00:00",
-      "resume": "Prix Recherche 2026, Pierre Paoletti décrypte les mécanismes clés de la communication entre neurones, en se concentrant sur des récepteurs membranaires. Son expertise dans des…",
       "image": ""
     }
   ]
