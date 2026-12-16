@@ -1,5 +1,5 @@
 {
-  "actualisation": "2026-12-15T02:15:23.624084+00:00",
+  "actualisation": "2026-12-16T02:29:15.883821+00:00",
   "articles": [
     {
       "source": "Inserm",
@@ -45,6 +45,15 @@
       "date": "2026-12-11T10:40:46+00:00",
       "resume": "Pourquoi les manchots pygmées rentrent-ils parfois le ventre quasi vide quand les poissons abondent au large ? Au sud de l’Australie, des scientifiques ont suivi les plongées…",
       "image": "https://lejournal.cnrs.fr/sites/default/files/styles/social/public/assets/images/istock-155285793_vp.jpg?itok=ePFwl1YM"
+    },
+    {
+      "source": "CNRS Terre et Univers",
+      "theme": "Géosciences",
+      "titre": "Décarboner la recherche : les carottes de glace en première ligne",
+      "lien": "https://www.insu.cnrs.fr/fr/cnrsinfo/decarboner-la-recherche-les-carottes-de-glace-en-premiere-ligne",
+      "date": "2026-12-10T13:38:46+00:00",
+      "resume": "",
+      "image": ""
     },
     {
       "source": "Inserm",
@@ -252,15 +261,6 @@
       "date": "2026-11-27T14:28:42+00:00",
       "resume": "Comment faire entrer du matériel génétique dans nos cellules pour nous soigner ? Une enveloppe doit le protéger, puis le libérer au bon moment. Des scientifiques cherchent à…",
       "image": "https://lejournal.cnrs.fr/sites/default/files/styles/social/public/assets/images/bab-synchrotron.00_02_27_00-still009_vp.jpg?itok=UGXjirfl"
-    },
-    {
-      "source": "CNRS Terre et Univers",
-      "theme": "Géosciences",
-      "titre": "5 laboratoires du CNRS contribueront à Plasma Observatory, la nouvelle mission de l’ESA",
-      "lien": "https://www.insu.cnrs.fr/fr/SelectionPlasmaObservatory",
-      "date": "2026-11-25T14:43:37+00:00",
-      "resume": "",
-      "image": ""
     },
     {
       "source": "Inserm",
