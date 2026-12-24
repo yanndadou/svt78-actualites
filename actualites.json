@@ -1,12 +1,21 @@
 {
-  "actualisation": "2026-12-23T14:04:55.355422+00:00",
+  "actualisation": "2026-12-24T14:07:11.033552+00:00",
   "articles": [
+    {
+      "source": "CNRS Le Journal",
+      "theme": "Vivant",
+      "titre": "S'étonner avec la science",
+      "lien": "https://lejournal.cnrs.fr/dossiers/setonner-avec-la-science",
+      "date": "2026-12-23T15:40:32+00:00",
+      "resume": "Sur les îles de Méditerranée il y a 1 million d’années, en Mésopotamie voilà 4000 ans, dans votre cuisine, dans votre corps, dans l’eau avec des micro-organismes ou sur la…",
+      "image": "https://lejournal.cnrs.fr/sites/default/files/styles/social/public/assets/images/adobestock_273428553_vp.jpg?itok=0Fs3penF"
+    },
     {
       "source": "CNRS Le Journal",
       "theme": "Vivant",
       "titre": "20 articles pour s’étonner avec la science (4)",
       "lien": "https://lejournal.cnrs.fr/dossiers/20-articles-pour-setonner-avec-la-science-4-1",
-      "date": "2026-12-23T08:49:30+00:00",
+      "date": "2026-12-23T15:37:37+00:00",
       "resume": "Chez un bébé ou chez un alien. Au Japon comme en Alaska. Sur les glaciers et dans les fourmilières. Au fond de l’Univers ou… des tombeaux. Et même sur un plateau de fromages.…",
       "image": "https://lejournal.cnrs.fr/sites/default/files/styles/social/public/assets/images/15_cedric_sueur_par_aurelien_prudor_vp.jpg?itok=7Jwtcvvq"
     },
@@ -259,15 +268,6 @@
       "titre": "Vulgarisation des enjeux climatiques : quand le CNRS et France Télévisions travaillent main dans la main",
       "lien": "https://www.insu.cnrs.fr/fr/medaille-journal-meteo-climat",
       "date": "2026-12-01T13:07:07+00:00",
-      "resume": "",
-      "image": ""
-    },
-    {
-      "source": "CNRS Terre et Univers",
-      "theme": "Géosciences",
-      "titre": "La Terre a-t-elle autrefois brutalement basculé en glaciation malgré un CO₂ élevé ?",
-      "lien": "https://www.insu.cnrs.fr/fr/cnrsinfo/la-terre-t-elle-autrefois-brutalement-bascule-en-glaciation-malgre-un-co2-eleve",
-      "date": "2026-12-01T10:42:54+00:00",
       "resume": "",
       "image": ""
     }
