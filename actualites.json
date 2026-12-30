@@ -1,14 +1,23 @@
 {
-  "actualisation": "2026-12-29T15:15:16.218023+00:00",
+  "actualisation": "2026-12-30T14:33:10.676474+00:00",
   "articles": [
     {
       "source": "CNRS Le Journal",
       "theme": "Vivant",
       "titre": "S'étonner avec la science",
       "lien": "https://lejournal.cnrs.fr/dossiers/setonner-avec-la-science",
-      "date": "2026-12-23T15:40:32+00:00",
+      "date": "2026-12-29T15:55:19+00:00",
       "resume": "Sur les îles de Méditerranée il y a 1 million d’années, en Mésopotamie voilà 4000 ans, dans votre cuisine, dans votre corps, dans l’eau avec des micro-organismes ou sur la…",
       "image": "https://lejournal.cnrs.fr/sites/default/files/styles/social/public/assets/images/adobestock_273428553_vp.jpg?itok=0Fs3penF"
+    },
+    {
+      "source": "CNRS Le Journal",
+      "theme": "Vivant",
+      "titre": "20 articles pour s’étonner avec la science (3)",
+      "lien": "https://lejournal.cnrs.fr/dossiers/20-articles-pour-setonner-avec-la-science-3-0",
+      "date": "2026-12-29T15:53:22+00:00",
+      "resume": "Voici 20 articles scientifiques aussi sérieux que surprenants publiés sur CNRS Le Journal. De la conquête de la terre ferme par les plantes au parfum des roses, des explosions…",
+      "image": "https://lejournal.cnrs.fr/sites/default/files/styles/social/public/assets/images/shutterstock_2095812622_vp.jpg?itok=K5AiFYNa"
     },
     {
       "source": "CNRS Le Journal",
@@ -124,7 +133,7 @@
       "titre": "2 projets INSU obtiennent une bourse ERC Consolidator 2026 !",
       "lien": "https://www.insu.cnrs.fr/fr/cnrsinfo/2-projets-insu-obtiennent-une-bourse-erc-consolidator-2026",
       "date": "2026-12-09T15:55:39+00:00",
-      "resume": "2 projets INSU obtiennent une bourse ERC Consolidator 2026 ! mrobe mer 09/12/2026 - 16:55 - A + A Chaque année, le Conseil Européen de la Recherche (ERC) finance, à travers ses…",
+      "resume": "",
       "image": ""
     },
     {
@@ -259,15 +268,6 @@
       "titre": "Gaia DR4 : 66 mois d’observations pour suivre les mouvements et les variations du ciel",
       "lien": "https://www.insu.cnrs.fr/fr/gaia-dr4-66-mois-dobservations-pour-suivre-les-mouvements-et-les-variations-du-ciel",
       "date": "2026-12-02T09:08:45+00:00",
-      "resume": "",
-      "image": ""
-    },
-    {
-      "source": "CNRS Terre et Univers",
-      "theme": "Géosciences",
-      "titre": "Vulgarisation des enjeux climatiques : quand le CNRS et France Télévisions travaillent main dans la main",
-      "lien": "https://www.insu.cnrs.fr/fr/medaille-journal-meteo-climat",
-      "date": "2026-12-01T13:07:07+00:00",
       "resume": "",
       "image": ""
     }
